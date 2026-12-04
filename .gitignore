@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+local.settings.json
+__azurite_db_*
+__blobstorage__/
+__queuestorage__/
+AzuriteConfig
+*.zip
