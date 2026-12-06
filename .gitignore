@@ -5,4 +5,5 @@ __azurite_db_*
 __blobstorage__/
 __queuestorage__/
 AzuriteConfig
-*.zip
+*.ziptest-result.json
+gcp-function/
